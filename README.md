@@ -1,0 +1,2 @@
+# An-lisis-de-la-inversi-n-en-Cetes-para-el-ahorro-a-largo-plazo
+Una herramienta interactiva diseñada para responder de forma visual y cruda la gran pregunta de los jóvenes ahorradores: ¿Realmente vale la pena invertir en CETES a largo plazo?  Este proyecto demuestra que desde temprana edad puede transformar pequeños ahorros constantes en metas financieras reales, evaluando los Certificados de la Tesorería 
